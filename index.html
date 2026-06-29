@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>📋 Lista de Tarefas</h1>
+    <p class="subtitle">Adicione, marque como concluída e remova suas tarefas. Tudo fica salvo no navegador.</p>
+
+    <!-- Formulário para adicionar uma nova tarefa -->
+    <form id="task-form">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="O que você precisa fazer?"
+        autocomplete="off"
+      />
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <p id="empty-message" class="empty-message">Nenhuma tarefa ainda. Adicione a primeira acima! 👆</p>
+
+    <!-- Lista de tarefas, preenchida dinamicamente pelo JavaScript -->
+    <ul id="task-list"></ul>
+
+    <p id="task-counter" class="task-counter"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
